@@ -1,0 +1,7 @@
+com.example.reminderapp-pngs-0 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\build\generated\res\pngs\debug
+com.example.reminderapp-updated_navigation_xml-1 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\build\generated\updated_navigation_xml\debug
+com.example.reminderapp-packageDebugResources-2 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.reminderapp-packageDebugResources-3 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.reminderapp-debug-4 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.reminderapp-debug-5 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\src\debug\res
+com.example.reminderapp-main-6 C:\Users\asus\AndroidStudioProjects\ReminderApp\app\src\main\res

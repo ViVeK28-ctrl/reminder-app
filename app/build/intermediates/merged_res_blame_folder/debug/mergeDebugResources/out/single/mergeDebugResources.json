@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/xml_backup_rules.xml.flat",
+        "source": "com.example.reminderapp-main-52:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.reminderapp-main-52:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_btn_neon_cyan.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/btn_neon_cyan.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/layout_item_reminder.xml.flat",
+        "source": "com.example.reminderapp-main-52:/layout/item_reminder.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_border_yellow.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/border_yellow.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_border_magenta.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/border_magenta.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/layout_activity_main.xml.flat",
+        "source": "com.example.reminderapp-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_border_green.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/border_green.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/drawable_border_cyan.xml.flat",
+        "source": "com.example.reminderapp-main-52:/drawable/border_cyan.xml"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.reminderapp-debug-50:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.reminderapp-main-52:/mipmap-xhdpi/ic_launcher_round.webp"
+    }
+]

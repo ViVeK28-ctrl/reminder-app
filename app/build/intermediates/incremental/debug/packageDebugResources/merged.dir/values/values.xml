@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#050510</color>
+    <color name="black">#000000</color>
+    <color name="card_bg">#0D0D25</color>
+    <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_green">#00FF88</color>
+    <color name="neon_magenta">#FF00E5</color>
+    <color name="neon_yellow">#D4FF00</color>
+    <color name="text_gray">#888888</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">ReminderApp</string>
+    <style name="Theme.ReminderApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="colorPrimary">@color/neon_cyan</item>
+    </style>
+</resources>
